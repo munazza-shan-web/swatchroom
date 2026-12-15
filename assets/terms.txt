@@ -1,0 +1,25 @@
+Swatchroom Terms & Conditions
+Effective [Effective date]
+Publisher [Developer name]
+
+Use
+
+By using Swatchroom you agree to these terms. Stop using the app if you disagree. You may use it to generate and edit color combinations for personal and commercial projects. You are responsible for lawful use and for respecting the rights of others.
+
+Ownership
+
+You retain rights to your own work. We claim no exclusive ownership over generated color combinations. The app code, branding and artwork belong to their respective rights holders. Third-party licenses continue to apply.
+
+Storage and accuracy
+
+Palettes are kept locally. Copy important combinations elsewhere before removing the app, resetting storage or changing devices. Browser previews can be temporary. Appearance varies by display, print process and lighting. Verify colors, contrast and accessibility requirements in your intended medium.
+
+Services and limits
+
+External email and clipboard services operate under their own terms. The app is provided as available. To the extent allowed by law we exclude liability for indirect losses, including lost designs or data. Mandatory consumer rights remain unaffected.
+
+Updates and termination
+
+You can stop using Swatchroom at any time. Distribution or support may change or end. We may withdraw permission for material violations where lawful. Revised terms will carry a new date and additional notice where required.
+
+Contact [Developer name] at support@example.com.

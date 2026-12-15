@@ -1,0 +1,9 @@
+Swatchroom • Color Palette Generator
+Version 1.0.0
+Created by [Developer name]
+
+Start with a mood and build a five-color palette for a poster, room, illustration or interface. Lock your favorite swatches and generate fresh neighbors. Select a mixer icon to fine-tune red, green and blue or paste a HEX value.
+
+Tap a swatch to copy its code. The copy menu exports the whole set as HEX, RGB or CSS. Bookmark a palette to keep a named copy in Saved. Opening a saved palette gives you an editable copy.
+
+Designed for offline Android use. No accounts, ads or subscriptions.

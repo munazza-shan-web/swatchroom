@@ -1,0 +1,6 @@
+PASS Analogous • 1000 generations
+PASS Pastel • 1000 generations
+PASS Vivid • 1000 generations
+PASS Earth • 1000 generations
+PASS Mono • 1000 generations
+PASS Split • 1000 generations

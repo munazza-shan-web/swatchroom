@@ -1,0 +1,23 @@
+Swatchroom Privacy Policy
+Effective [Effective date]
+Publisher [Developer name]
+
+Local information
+
+Swatchroom stores your current colors, locked swatches, selected palette style, theme and saved palettes including names in a private Android database or browser local storage. It does not require an account. We do not transmit this information to a developer server, sell it or use advertising or analytics SDKs.
+
+Actions you choose
+
+Copying colors writes to the system clipboard. Clipboard managers may retain copies. Contact buttons open your chosen email application. Only sending a message gives us your address and message contents. We use these to handle support and retain them as needed to resolve requests and comply with applicable obligations. Email and browser providers may handle data under their own policies.
+
+Control and security
+
+Remove individual palettes from Saved. Clear app data or browser site data to remove the local library and preferences. Copies outside the app must be removed separately. Browser profiles, device management, backup settings and device transfers may affect retention. No additional encryption or cloud recovery is provided. Avoid sensitive palette names and protect access to your device.
+
+Children and your rights
+
+This general creative tool is not directed at children under 13. We do not knowingly seek personal information from children. Guardians may contact us with concerns. Contact us to request access, correction or deletion of correspondence, or exercise applicable local privacy rights. We cannot access local palettes remotely.
+
+Changes and questions
+
+Updates will be published with a revised date. Contact [Developer name] at support@example.com.
