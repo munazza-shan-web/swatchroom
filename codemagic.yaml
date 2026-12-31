@@ -1,3 +1,4 @@
+
 workflows:
   ios-release:
     name: Swatchroom iOS Release
@@ -34,7 +35,6 @@ workflows:
             echo "Signing files retrieved or created."
           else
             status=$?
-            # Only emit known error categories, never the raw CLI response.
             case "$output" in
               *UNAUTHORIZED*|*Unauthorized*|*"HTTP 401"*) reason="Authentication failed" ;;
               *FORBIDDEN*|*Forbidden*|*"HTTP 403"*) reason="Access forbidden" ;;
@@ -56,3 +56,7 @@ workflows:
           flutter build ipa --release --export-options-plist="$HOME/export_options.plist"
     artifacts:
       - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
